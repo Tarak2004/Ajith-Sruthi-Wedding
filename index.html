@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wedding Invitation | Ajith & Sruthi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+<audio id="weddingMusic" loop>
+    <source src="music/wedding.mp3" type="audio/mpeg">
+</audio>
+    <!-- =========================
+         OPENING SCREEN
+    ========================== -->
+
+    <div class="opening-screen" id="openingScreen">
+
+        <div class="petal petal-1">✿</div>
+        <div class="petal petal-2">❀</div>
+        <div class="petal petal-3">✿</div>
+
+        <p class="small-title">
+            Together with their families
+        </p>
+
+        <div class="ring">
+            💍
+        </div>
+
+        <h1>
+            You're Invited
+        </h1>
+
+        <p class="opening-text">
+            To celebrate the beginning of<br>
+            a beautiful new journey
+        </p>
+
+        <button onclick="openInvitation()">
+            Open Invitation
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main id="mainContent">
+
+
+        <!-- =========================
+             HERO
+        ========================== -->
+
+        <section class="hero">
+
+            <div class="overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="save-date">
+                    SAVE THE DATE
+                </p>
+
+                <div class="decorative-line">
+                    <span>✦</span>
+                </div>
+
+                <h2>
+                    Ajith
+                </h2>
+
+                <div class="ampersand">
+                    &
+                </div>
+
+                <h2>
+                    Sruthi
+                </h2>
+
+                <p class="wedding-text">
+                    are getting married
+                </p>
+
+
+                <!-- WEDDING DATE -->
+
+                <div class="date">
+
+                    <span>30</span>
+
+                    <div>
+                        <small>AUGUST</small>
+                        <strong>2026</strong>
+                    </div>
+
+                </div>
+
+
+                <!-- WEDDING VENUE -->
+
+                <p class="location">
+                    Sri Chowdeswari Kalyana Mandapam
+                    <br>
+                    Sompeta
+                </p>
+
+
+                <!-- WEDDING TIME -->
+
+                <div class="wedding-time">
+                    <span>
+                        11:23 PM
+                    </span>
+                </div>
+
+
+                <div class="scroll">
+
+                    <span>
+                        Scroll to explore
+                    </span>
+
+                    <div class="arrow">
+                        ↓
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             COUPLE SECTION
+        ========================== -->
+
+        <section class="couple-section">
+
+            <p class="section-label">
+                THE HAPPY COUPLE
+            </p>
+
+            <h2 class="section-title">
+                Two Hearts, One Beautiful Journey
+            </h2>
+
+            <div class="gold-line">
+                ✦
+            </div>
+
+            <p class="section-description">
+                We found each other, we found love,
+                and now we're beginning a beautiful
+                new chapter together.
+            </p>
+
+
+            <div class="couple-container">
+
+
+                <!-- GROOM -->
+
+                <div class="person">
+
+                    <div class="person-image groom-image">
+                        <img
+                            src="images/img1.jpg"
+                            alt="Groom Ajith">
+                    </div>
+
+                    <h3>
+                        Ajith
+                    </h3>
+
+                    <p>
+                        Groom
+                    </p>
+
+                </div>
+
+
+                <!-- HEART -->
+
+                <div class="heart">
+                    ♡
+                </div>
+
+
+                <!-- BRIDE -->
+
+                <div class="person">
+
+                    <div class="person-image bride-image">
+                        <img
+                            src="images/img2.jpg"
+                            alt="Bride Sruthi">
+                    </div>
+
+                    <h3>
+                        Sruthi
+                    </h3>
+
+                    <p>
+                        Bride
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             COUNTDOWN
+        ========================== -->
+
+        <section class="countdown-section">
+
+            <div class="countdown-overlay"></div>
+
+            <div class="countdown-content">
+
+                <p class="section-label">
+                    OUR BIG DAY
+                </p>
+
+                <h2 class="section-title light">
+                    Counting Down to Forever
+                </h2>
+
+                <div class="gold-line">
+                    ✦
+                </div>
+
+
+                <div class="countdown">
+
+                    <div class="time-box">
+
+                        <span id="days">
+                            00
+                        </span>
+
+                        <small>
+                            DAYS
+                        </small>
+
+                    </div>
+
+
+                    <div class="time-box">
+
+                        <span id="hours">
+                            00
+                        </span>
+
+                        <small>
+                            HOURS
+                        </small>
+
+                    </div>
+
+
+                    <div class="time-box">
+
+                        <span id="minutes">
+                            00
+                        </span>
+
+                        <small>
+                            MINUTES
+                        </small>
+
+                    </div>
+
+
+                    <div class="time-box">
+
+                        <span id="seconds">
+                            00
+                        </span>
+
+                        <small>
+                            SECONDS
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <p class="countdown-date">
+                    30 August 2026 • 11:23 PM
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             WEDDING EVENTS
+        ========================== -->
+
+        <section class="events-section">
+
+            <p class="section-label">
+                JOIN US
+            </p>
+
+            <h2 class="section-title">
+                Wedding Celebrations
+            </h2>
+
+            <div class="gold-line">
+                ✦
+            </div>
+
+            <p class="section-description">
+                With the blessings of our families,
+                we invite you to join us for these
+                beautiful moments of celebration.
+            </p>
+
+
+            <div class="events-container">
+
+
+                <!-- WEDDING DINNER -->
+
+                <div class="event-card">
+
+                    <div class="event-icon">
+                        ✦
+                    </div>
+
+                    <p class="event-date">
+                        30 AUGUST 2026
+                    </p>
+
+                    <h3>
+                        Wedding Dinner
+                    </h3>
+
+                    <p class="event-time">
+                        7:00 PM
+                    </p>
+
+                    <p class="event-location">
+                        Sri Chowdeswari Kalyana Mandapam
+                        <br>
+                        Sompeta
+                    </p>
+
+                    <p class="event-description">
+                        Join us for a delightful dinner,
+                        celebration and unforgettable
+                        moments with family and friends.
+                    </p>
+
+                </div>
+
+
+                <!-- THE WEDDING -->
+
+                <div class="event-card featured">
+
+                    <div class="event-icon">
+                        ♡
+                    </div>
+
+                    <p class="event-date">
+                        30 AUGUST 2026
+                    </p>
+
+                    <h3>
+                        The Wedding
+                    </h3>
+
+                    <p class="event-time">
+                        11:23 PM
+                    </p>
+
+                    <p class="event-location">
+                        Sri Chowdeswari Kalyana Mandapam
+                        <br>
+                        Sompeta
+                    </p>
+
+                    <p class="event-description">
+                        With the blessings of our families,
+                        we begin our forever together.
+                        Your presence will make our special
+                        day even more memorable.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PHOTO GALLERY
+        ========================== -->
+
+        <section class="gallery-section">
+
+            <p class="section-label">
+                OUR MEMORIES
+            </p>
+
+            <h2 class="section-title">
+                Moments We Cherish
+            </h2>
+
+            <div class="gold-line">
+                ✦
+            </div>
+
+            <p class="section-description">
+                A few precious moments from our journey
+                together.
+            </p>
+
+
+            <div class="gallery">
+
+
+                <!-- IMAGE 1 -->
+
+                <div class="gallery-item large">
+
+                    <img
+                        src="images/img5.jpg"
+                        alt="Wedding couple">
+
+                </div>
+
+
+                <!-- IMAGE 2 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="images/img3.jpg"
+                        alt="Wedding celebration">
+
+                </div>
+
+
+                <!-- IMAGE 3 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="images/img4.jpg"
+                        alt="Wedding ceremony">
+
+                </div>
+
+
+                <!-- IMAGE 4 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="images/img7.jpg"
+                        alt="Wedding decoration">
+
+                </div>
+
+
+                <!-- IMAGE 5 -->
+
+                <div class="gallery-item large">
+
+                    <img
+                        src="images/img6.jpg"
+                        alt="Bride and groom">
+
+                </div>
+
+
+                <!-- IMAGE 6 -->
+
+                <div class="gallery-item">
+
+                    <img
+                        src="images/img8.jpg"
+                        alt="Wedding flowers">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+
+        <footer>
+
+            <div class="footer-heart">
+                ♡
+            </div>
+
+            <h2>
+                Ajith & Sruthi
+            </h2>
+
+            <p>
+                With love, laughter and happily ever after.
+            </p>
+
+            <span>
+                © 2026 Wedding Invitation
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
